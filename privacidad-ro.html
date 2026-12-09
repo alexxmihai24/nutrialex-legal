@@ -24,7 +24,7 @@
 <main>
 <nav class="langs"><a href="privacidad.html" lang="es">Español</a> · <a href="privacidad-en.html" lang="en">English</a> · <a href="privacidad-ro.html" lang="ro" aria-current="page">Română</a></nav>
 <h1>Politica de confidențialitate NutriAlex AI</h1>
-<p class="muted">Ultima actualizare: 17 noiembrie 2026</p>
+<p class="muted">Ultima actualizare: 9 decembrie 2026</p>
 <p class="muted">Aceasta este o traducere a <a href="privacidad.html">versiunii în limba spaniolă</a>, care prevalează în caz de neconcordanță.</p>
 
 <p>NutriAlex AI este o aplicație de nutriție: înregistrezi ce mănânci, îți vezi caloriile și macronutrienții și primești un plan de mese și o rutină de exerciții. Această politică explică ce date folosește aplicația, unde sunt păstrate și cu cine sunt partajate.</p>
@@ -55,7 +55,10 @@
   <tr><th>Când</th><th>Ce se trimite</th><th>Cui</th></tr>
   <tr><td>Analizezi o fotografie cu mâncare</td><td>Fotografia, micșorată</td><td>Serverul nostru și Google (Gemini)</td></tr>
   <tr><td>Analizezi o fotografie a frigiderului</td><td>Fotografia, obiectivul tău, caloriile țintă, restricțiile alimentare și alergiile tale (ca să nu-ți propună rețete pe care nu le poți mânca)</td><td>Serverul nostru și Google (Gemini)</td></tr>
+  <tr><td>Identifici un aparat de sală cu o fotografie</td><td>Fotografia micșorată și zonele de accidentare dacă le-ai indicat (pentru avertizări). Fotografia nu se salvează</td><td>Serverul nostru și Google (Gemini)</td></tr>
+  <tr><td>Ceri analiza săptămânală a Coach-ului AI</td><td>Un rezumat numeric al ultimelor 7 zile (obiectiv, media de calorii și proteine, antrenamente finalizate și ultima greutate). Numele tău nu se trimite</td><td>Serverul nostru și Google (Gemini)</td></tr>
   <tr><td>Îl întrebi pe Alex</td><td>Întrebarea ta, vârsta, obiectivul, caloriile țintă, restricțiile și bugetul. Numele tău nu se trimite</td><td>Serverul nostru și Google (Gemini)</td></tr>
+  <tr><td>Gestionezi un abonament (Basic, Pro sau Premium)</td><td>Identificatorul contului tău și starea achiziției din Google Play (fără date de sănătate sau fotografii)</td><td>Google Play și RevenueCat</td></tr>
   <tr><td>Orice folosire a AI</td><td>Identificatorul contului tău, pentru a număra analizele folosite, și limba aplicației, ca să-ți răspundă în ea</td><td>Serverul nostru</td></tr>
   <tr><td>Intri cu Google</td><td>Cererea ta de autentificare; Google ne trimite înapoi numele tău, e-mailul și fotografia de profil</td><td>Google</td></tr>
   <tr><td>Cât timp ești conectat</td><td>Copia datelor tale (punctul 2 bis)</td><td>Serverul nostru</td></tr>
@@ -82,6 +85,7 @@
   <li><strong>USDA FoodData Central</strong> (Statele Unite): baza de date publică de nutrienți a Departamentului Agriculturii al SUA.</li>
   <li><strong>Cloudflare Turnstile</strong> (Statele Unite): când îți creezi un cont, te conectezi sau ceri o parolă nouă, verifică faptul că nu ești un robot. Primește date tehnice de la browserul intern al aplicației (adresa IP, tipul dispozitivului și al browserului) doar pentru această verificare. Temei juridic: interesul legitim de a preveni abuzurile.</li>
   <li><strong>GitHub Pages</strong> (Statele Unite): de aici aplicația descarcă, cel mult o dată pe zi, tabelul public cu prețurile medii pentru lista de cumpărături (date ale Ministerului Agriculturii din Spania). Nu se trimite nicio dată despre tine; ca la orice descărcare, GitHub vede adresa IP.</li>
+  <li><strong>RevenueCat</strong> (Statele Unite) și <strong>Google Play Billing</strong>: procesează plățile și verifică dacă contul tău are un abonament activ (Basic, Pro sau Premium). RevenueCat primește doar identificatorul contului tău și starea abonamentului din Google Play; nu primește niciodată date de sănătate, mese sau fotografii.</li>
 </ul>
 
 <h2>6. Cât timp</h2>
@@ -98,8 +102,9 @@
 
 <h2>9. Permisiunile telefonului</h2>
 <ul>
-  <li><strong>Camera:</strong> pentru a fotografia mâncarea sau frigiderul și pentru a citi coduri de bare. Se folosește doar când ceri tu.</li>
+  <li><strong>Camera:</strong> pentru a fotografia mâncarea, frigiderul sau un aparat de sală și pentru a citi coduri de bare. Se folosește doar când ceri tu.</li>
   <li><strong>Fotografii:</strong> se deschide selectorul sistemului doar pentru fotografia pe care o alegi.</li>
+  <li><strong>Notificări:</strong> doar dacă le activezi, pentru a-ți aminti să notezi mesele sau să te anunțe când s-a terminat pauza între serii. Sunt generate local pe telefon, fără a trimite date către niciun server.</li>
   <li><strong>Activitate fizică (pași):</strong> doar dacă permiți, serviciile Google Play de pe telefon îți înregistrează pașii (chiar și cu aplicația închisă, fără cont Google), iar aplicația îi citește ca să arate pe ecranul principal pașii și kilometrii de azi. Pașii rămân pe telefonul tău: nu se salvează în contul tău și nu se trimit către AI sau altcuiva. Poți retrage permisiunea oricând din setările telefonului.</li>
 </ul>
 

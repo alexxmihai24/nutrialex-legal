@@ -24,7 +24,7 @@
 <main>
 <nav class="langs"><a href="privacidad.html" lang="es">Español</a> · <a href="privacidad-en.html" lang="en" aria-current="page">English</a> · <a href="privacidad-ro.html" lang="ro">Română</a></nav>
 <h1>NutriAlex AI privacy policy</h1>
-<p class="muted">Last updated: 17 November 2026</p>
+<p class="muted">Last updated: 9 December 2026</p>
 <p class="muted">This is a translation of the <a href="privacidad.html">Spanish version</a>, which prevails in case of any discrepancy.</p>
 
 <p>NutriAlex AI is a nutrition app: you log what you eat, see your calories and macros, and get a meal plan and an exercise routine. This policy explains what data the app uses, where it is stored and who it is shared with.</p>
@@ -55,7 +55,10 @@
   <tr><th>When</th><th>What is sent</th><th>To whom</th></tr>
   <tr><td>You analyse a food photo</td><td>The photo, reduced in size</td><td>Our server and Google (Gemini)</td></tr>
   <tr><td>You analyse a photo of your fridge</td><td>The photo, your goal, your calorie target, your dietary restrictions and your allergies (so that it doesn't suggest recipes you can't eat)</td><td>Our server and Google (Gemini)</td></tr>
+  <tr><td>You identify a gym machine by photo</td><td>The reduced photo and your injury zones if set (for safety warnings). The photo is not stored</td><td>Our server and Google (Gemini)</td></tr>
+  <tr><td>You request the Weekly AI Coach review</td><td>A numeric summary of the last 7 days (goal, average calories and protein, workouts completed and latest weight). Your name is not sent</td><td>Our server and Google (Gemini)</td></tr>
   <tr><td>You ask Alex</td><td>Your question, age, goal, calorie target, restrictions and budget. Your name is not sent</td><td>Our server and Google (Gemini)</td></tr>
+  <tr><td>You manage a subscription (Basic, Pro or Premium)</td><td>Your account identifier and Google Play purchase status (no health data or photos)</td><td>Google Play and RevenueCat</td></tr>
   <tr><td>Any use of the AI</td><td>Your account identifier, to count the analyses used, and the app's language, so that it answers you in it</td><td>Our server</td></tr>
   <tr><td>You sign in with Google</td><td>Your sign-in request; Google sends us back your name, your email and your profile picture</td><td>Google</td></tr>
   <tr><td>While you are signed in</td><td>The copy of your data (section 2a)</td><td>Our server</td></tr>
@@ -82,6 +85,7 @@
   <li><strong>USDA FoodData Central</strong> (United States): public nutrient database of the US Department of Agriculture.</li>
   <li><strong>Cloudflare Turnstile</strong> (United States): when you create an account, sign in or ask for a new password, it checks that you are not a robot. It receives technical data from the app's built-in browser (IP address, device and browser type) only for that check. Legal basis: legitimate interest in preventing abuse.</li>
   <li><strong>GitHub Pages</strong> (United States): from here the app downloads, at most once a day, the public table of average prices for the shopping list (data from the Spanish Ministry of Agriculture). None of your data is sent; as with any download, GitHub sees the IP address.</li>
+  <li><strong>RevenueCat</strong> (United States) and <strong>Google Play Billing</strong>: process payments and verify whether your account has an active subscription (Basic, Pro or Premium). RevenueCat only receives your account identifier and Google Play subscription status; it never receives health data, meals or photos.</li>
 </ul>
 
 <h2>6. How long</h2>
@@ -98,8 +102,9 @@
 
 <h2>9. Phone permissions</h2>
 <ul>
-  <li><strong>Camera:</strong> to photograph your food or your fridge and to read barcodes. It is only used when you ask.</li>
+  <li><strong>Camera:</strong> to photograph your food, your fridge or a gym machine and to read barcodes. It is only used when you ask.</li>
   <li><strong>Photos:</strong> the system picker opens only for the photo you choose.</li>
+  <li><strong>Notifications:</strong> only if enabled, to remind you to log meals or notify you when a workout rest timer ends. Generated locally on your phone without sending data to any server.</li>
   <li><strong>Physical activity (steps):</strong> only if you allow it, Google Play services on your phone record your steps (also while the app is closed, without a Google account) and the app reads them to show today's steps and kilometres on the Home screen. Your steps stay on your phone: they are not saved to your account or sent to the AI or anyone else. You can remove the permission at any time in your phone's settings.</li>
 </ul>
 
