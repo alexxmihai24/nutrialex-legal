@@ -8,7 +8,8 @@
      Turnstile (Cloudflare) comprueba que no es un robot; el token va a Supabase, que lo valida con la clave secreta. -->
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=init&render=explicit" async defer></script>
 <style>
-  html, body { margin: 0; padding: 0; background: #0a1a0a; }
+  /* Sin fondo: se ve el de la app, claro u oscuro. */
+  html, body { margin: 0; padding: 0; background: transparent; }
   body { display: flex; justify-content: center; align-items: center; min-height: 70px; }
 </style>
 </head>
@@ -19,8 +20,11 @@
   // La de prueba de Cloudflare, que siempre pasa, es '1x00000000000000000000AA'.
   var SITE_KEY = '0x4AAAAAAFnIxDBRWO-3i47x';
   // La app pasa su idioma (?lang=es|en|ro); sin el, el del movil.
-  var LANG = new URLSearchParams(location.search).get('lang');
+  var PARAMS = new URLSearchParams(location.search);
+  var LANG = PARAMS.get('lang');
   if (['es', 'en', 'ro'].indexOf(LANG) < 0) LANG = 'auto';
+  // Y el modo (?theme=light|dark); las versiones de antes de la 6 no lo pasan y son oscuras.
+  var THEME = PARAMS.get('theme') === 'light' ? 'light' : 'dark';
 
   function send(msg) {
     if (window.ReactNativeWebView) window.ReactNativeWebView.postMessage(JSON.stringify(msg));
@@ -29,7 +33,7 @@
   function init() {
     turnstile.render('#widget', {
       sitekey: SITE_KEY,
-      theme: 'dark',
+      theme: THEME,
       language: LANG,
       callback: function (token) { send({ token: token }); },
       'expired-callback': function () { send({ expired: true }); },
