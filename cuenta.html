@@ -2,8 +2,9 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.2/dist/umd/supabase.js 'sha256-5L+/XGZjsL89jyP7maDKhbbaEptggktYa68bZUmUrXU='; style-src 'sha256-i7d+oS2d309Vr21F04cGIF0fAQldkrUywAQxdlA/6tY='; connect-src https://dthvytwxfeqpaghdpgmi.supabase.co; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tu cuenta · NutriAlex AI</title>
 <style>
   :root { --bg: #ffffff; --text: #1a1a1a; --muted: #555; --accent: #3f6212; --line: #d4d4d4; --danger: #b91c1c; --btn-text: #ffffff; }
@@ -41,6 +42,9 @@
         integrity="sha384-Rj26LVGvoeRVR6+mwQmFfcR3QOBEwT+ZmuCWpuiqeTzJpCs0ER4ITAWGb4Hiy3Ok"
         crossorigin="anonymous"></script>
 <script>
+  // GitHub Pages no deja prohibir con una cabecera que otra web meta esta dentro de la suya: se comprueba aqui.
+  if (window.top !== window.self) { document.documentElement.hidden = true; throw new Error('dentro de otra web'); }
+
   // Pagina de los enlaces de los correos de Supabase Auth (confirmar correo y cambiar contrasena).
   // La URL y la clave publicable son publicas, igual que en la app. El token llega en el fragmento (#),
   // que el navegador no envia a ningun servidor, y la sesion no se guarda (persistSession: false).
